@@ -1,0 +1,506 @@
+body {
+    background-color: black;
+}
+
+@font-face {
+    font-family: "Cardival";
+    src: url("Cardival-Demo-BF68997a419eece.ttf");
+}
+
+@font-face {
+    font-family: "RMNeue";
+    src: url("RMNeueTRIAL-Regular.otf");
+}
+
+h1, h2, h3, h4, h5, h6, ul, li, p, a, span, div {
+    color: rgb(198, 135, 47);
+}
+
+nav {
+    left: 4%;
+    align-items: center;
+    top: 10px;
+    text-align: center;
+    padding-top: 0.5em;
+    padding-bottom: 0.5em;
+    height: 60px;
+    width: 91.7%;
+    border-radius: 20px;
+    position: fixed;
+    z-index: 1;
+    background: rgba(255, 255, 255, 0);
+    backdrop-filter: blur(10px);
+}
+
+#logo {
+    width: 15em;
+    position: relative;
+    top: -20px;
+    padding-left: 0;
+    left: -150px;
+    font-family: "Cardival";
+    color: orange;
+    font-size: 2em;
+    font-weight: 200;
+}
+
+ul {
+    display: inline;
+    float: right;
+    margin-top: -85px;
+    position: relative;
+}
+
+li {
+    cursor: pointer;
+    list-style-type: none;
+    font-size: 1.5em;
+    font-family: "Cardival";
+    color: rgb(255, 194, 102);
+    display: inline;
+    padding-right: 40px;
+}
+
+#header {
+    font-size: 15em;
+    font-family: "Cardival";
+    position: relative;
+    top: 1.15em;
+    left: 0px;
+    font-weight: 200;
+    color: rgb(214, 152, 105);
+}
+
+.mainImage {
+    float: right;
+    border-radius: 80px;
+    width: auto;
+    height: 600px;
+    position: absolute;
+    top: 7em;
+    right: 6em;
+    z-index: -1;
+}
+
+#intro {
+    font-family: "RMNeue";
+    position: absolute;
+    margin-top: -1.5em;
+    padding-left: 15em;
+    padding-right: 2em;
+    right: 1em;
+    font-size: 3em;
+    width: 700px;
+    line-height: 1.5em;
+    display: flex;
+    justify-content: right;
+    text-align: right;
+}
+
+.introImage1 {
+    border-radius: 30px;
+    width: 600px;
+    height: auto;
+    position: relative;
+    top: 12em;
+    left: 5em;
+    z-index: -1;
+}
+
+#intro2 {
+    font-family: "RMNeue";
+    position: absolute;
+    margin-top: 8em;
+    left: 2em;
+    padding-right: 15em;
+    right: 1em;
+    font-size: 3em;
+    width: 700px;
+    line-height: 1.5em;
+    display: flex;
+    justify-content: right;
+    text-align: left;
+}
+
+.introImage2 {
+    border-radius: 30px;
+    width: 600px;
+    height: auto;
+    position: relative;
+    top: 40em;
+    right: -13em;
+    z-index: -1;
+}
+
+#resortsHomePageHeader {
+    text-underline-offset: 10px;
+    font-family: "Cardival";
+    position: absolute;
+    top: 26.4em;
+    left: 3em;
+    font-size: 4em;
+    color: rgb(214, 152, 105);
+}
+
+#ResortsText {
+    font-family: "RMNeue";
+    position: relative;
+    top: 34em;
+    left: 20.5em;
+    font-size: 1.5em;
+    width: 550px;
+    line-height: 1.5em;
+    color: rgb(198, 135, 47);
+    text-align: center;
+}
+
+.resortsHomePageImage1 {
+    float: center;
+    border-radius: 40px;
+    width: 700px;
+    height: auto;
+    position: absolute;
+    padding-top: 53em;
+    left: 3em;
+    z-index: -1;
+
+}
+
+.jungletropisDiv {
+    position: absolute;
+    margin-top: 50em;
+    right: 28em;
+    text-align: center;
+    width: 250px;
+    height: 70px;
+    border-radius: 20px;
+    opacity: 1;
+}
+
+#jungletropisDivh1 {
+    font-family: "Cardival";
+    color: rgb(241, 146, 73);
+    font-size: 6em;
+    margin-top: 0.5em;
+    text-align: center;
+    font-weight: 200;
+}
+
+#jungletropisDivP {
+    font-family: "RMNeue";
+    color: rgb(198, 135, 47);
+    font-size: 1.5em;
+    margin-top: -0.2em;
+    width: 580px;
+    text-align: center;
+    font-weight: 100;
+}
+
+.resortsHomePageImage2 {
+    float: center;
+    border-radius: 40px;
+    width: 700px;
+    height: auto;
+    position: absolute;
+    padding-top: 83em;
+    right: 3em;
+    z-index: -1;
+
+}
+
+.LuxurySeasideHousesDiv {
+    position: absolute;
+    margin-top: 80em;
+    left: 5em;
+    text-align: center;
+    width: 250px;
+    height: 110px;
+    border-radius: 20px;
+    opacity: 1;
+}
+
+#LuxurySeasideHousesDivh1 {
+    font-family: "Cardival";
+    color: rgb(241, 146, 73);
+    font-size: 6em;
+    margin-top: 0.5em;
+    text-align: right;
+    font-weight: 200;
+}
+
+#LuxurySeasideHousesDivP {
+    font-family: "RMNeue";
+    color: rgb(198, 135, 47);
+    font-size: 1.5em;
+    margin-top: -0.2em;
+    width: 580px;
+    text-align: center;
+    font-weight: 100;
+}
+
+#viewMoreResortsButton {
+    font-family: "Cardival";
+    position: absolute;
+    margin-top: 56em;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 2em;
+    padding: 0.5em 1.5em;
+    border-radius: 30px;
+    background-color: rgba(255, 194, 102, 0.8);
+    color: black;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.5s ease;
+}
+
+#viewMoreResortsButton:hover {
+    font-family: "Cardival";
+    position: absolute;
+    margin-top: 56em;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 2em;
+    padding: 0.5em 1.5em;
+    border-radius: 30px;
+    background-color: rgba(0, 0, 0, 0.8);
+    color: rgba(255, 194, 102, 0.8);
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.5s ease;
+}
+
+.holidayHomesHomePageHeader {
+    font-family: "Cardival";
+    position: absolute;
+    top: 48em;
+    left: 6em;
+    font-size: 4em;
+    color: rgb(214, 152, 105);
+}
+
+#HolidayHomesHomePageText {
+    font-family: "RMNeue";
+    position: relative;
+    top: 87em;
+    left: 20.5em;
+    font-size: 1.5em;
+    width: 550px;
+    line-height: 1.5em;
+    color: rgb(198, 135, 47);
+    text-align: center;
+}
+
+.holidayHomesHomePageImage1 {
+    float: center;
+    border-radius: 40px;
+    width: 700px;
+    height: auto;
+    position: absolute;
+    padding-top: 132em;
+    left: 3em;
+    z-index: -1;
+
+}
+
+#SeasideLuxuryVillaDivh1 {
+    font-family: "Cardival";
+    color: rgb(241, 146, 73);
+    font-size: 4em;
+    margin-top: 34em;
+    right: 2em;
+    position: absolute;
+    text-align: center;
+    font-weight: 200;
+}
+
+#SeasideLuxuryVillaDivP {
+    font-family: "RMNeue";
+    color: rgb(198, 135, 47);
+    font-size: 1.5em;
+    margin-top: 99em;
+    right: 5em;
+    position: absolute;
+    width: 580px;
+    text-align: right;
+    font-weight: 100;
+}
+
+.holidayHomesHomePageImage2 {
+    float: right;
+    border-radius: 40px;
+    width: 700px;
+    height: auto;
+    position: absolute;
+    padding-top: 162em;
+    right: 3em;
+    z-index: -1;
+}
+
+#LuxurySavannaRetreatDivh1 {
+    font-family: "Cardival";
+    color: rgb(241, 146, 73);
+    font-size: 4em;
+    margin-top: 42em;
+    left: 1em;
+    padding-right: 12em;
+    position: absolute;
+    text-align: left;
+    font-weight: 200;
+}
+
+#LuxurySavannaRetreatDivP {
+    font-family: "RMNeue";
+    color: rgb(198, 135, 47);
+    font-size: 1.5em;
+    margin-top: 122em;
+    left: 3em;
+    padding-right: 12em;
+    position: absolute;
+    width: 580px;
+    text-align: left;
+    font-weight: 100;
+}
+
+#viewMoreResortsButton2 {
+    font-family: "Cardival";
+    position: absolute;
+    margin-top: 98em;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 2em;
+    padding: 0.5em 1.5em;
+    border-radius: 30px;
+    background-color: rgba(255, 194, 102, 0.8);
+    color: black;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.5s ease;
+}
+
+#viewMoreResortsButton2:hover {
+    font-family: "Cardival";
+    position: absolute;
+    margin-top: 98em;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 2em;
+    padding: 0.5em 1.5em;
+    border-radius: 30px;
+    background-color: rgba(0, 0, 0, 0.8);
+    color: rgba(255, 194, 102, 0.8);
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.5s ease;
+}
+
+#footerHeader {
+    font-family: "Cardival";
+    position: absolute;
+    top: 56em;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 5em;
+    color: rgb(214, 152, 105);
+    text-align: center;
+    width: 1100px;
+    font-weight: 200;
+}
+
+#footerText {
+    font-family: "RMNeue";
+    position: absolute;
+    top: 151em;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 2em;
+    width: 800px;
+    line-height: 1.5em;
+    color: rgb(198, 135, 47);
+    text-align: center;
+}
+
+#getStartedButton {
+    font-family: "Cardival";
+    position: absolute;
+    top: 157em;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 2em;
+    padding: 0.5em 1.5em;
+    border-radius: 30px;
+    background-color: rgba(255, 194, 102, 0.8);
+    color: black;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.5s ease;
+}
+
+#getStartedButton:hover {
+    font-family: "Cardival";
+    position: absolute;
+    top: 157em;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 2em;
+    padding: 0.5em 1.5em;
+    border-radius: 30px;
+    background-color: rgba(0, 0, 0, 0.8);
+    color: rgba(255, 194, 102, 0.8);
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.5s ease;
+}
+
+#footerLogo {
+    font-family: "Cardival";
+    font-size: 20em;
+    position: absolute;
+    float: right;
+    bottom: -0.8em;
+    left: 2em;
+    transform: translateX(-50%);
+    color: rgb(0, 0, 0);
+    text-align: left;
+    font-weight: 200;
+}
+
+#footerHomePageFacebookLink {
+    font-family: "RMNeue";
+    font-size: 2em;
+    position: absolute;
+    bottom: 17em;
+    left: 2em;
+    color: rgb(0, 0, 0);
+    text-align: right;
+}
+
+#footerHomePageXLink {
+    font-family: "RMNeue";
+    font-size: 2em;
+    position: absolute;
+    bottom: 15em;
+    left: 2em;
+    color: rgb(0, 0, 0);
+    text-align: right;
+}
+
+#footerHomePageTikTokLink {
+    font-family: "RMNeue";
+    font-size: 2em;
+    position: absolute;
+    bottom: 13em;
+    left: 2em;
+    color: rgb(0, 0, 0);
+    text-align: right;
+}
+
+.footerHomePage {
+    width: 99%;
+    height: 700px;
+    background-color: rgb(211, 81, 30);
+    position: absolute;
+    top: 335em;
+    z-index: -1;
+    border-radius: 20px;
+}
